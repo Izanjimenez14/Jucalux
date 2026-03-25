@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jucalux | Electricistas Profesionales 24/7</title>
+    <meta name="description" content="Servicios eléctricos profesionales, instalaciones, mantenimiento y urgencias 24/7. Calidad y seguridad garantizada con Jucalux." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="ph-fill ph-lightning"></i>
+                Juca<span>lux</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#nosotros" class="nav-link">Nosotros</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="tel:+34900000000" class="btn btn-primary">
+                    <i class="ph ph-phone-call"></i>
+                    Llamar Urgencia
+                </a>
+                <button class="menu-toggle" aria-label="Abrir menú">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <a href="#servicios" class="mobile-link">Servicios</a>
+            <a href="#nosotros" class="mobile-link">Nosotros</a>
+            <a href="#contacto" class="mobile-link">Contacto</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="inicio">
+            <div class="hero-background"></div>
+            <div class="container hero-container pt-32 pb-20">
+                <div class="hero-content reveal">
+                    <div class="badge">Atención 24/7 Disponible</div>
+                    <h1 class="hero-title">Tu Solución Eléctrica de <span>Confianza</span></h1>
+                    <p class="hero-subtitle">Instalaciones, mantenimiento y reparaciones urgentes. Servicio rápido, profesional y con total garantía de seguridad para tu hogar o negocio.</p>
+                    <div class="hero-buttons">
+                        <a href="#contacto" class="btn btn-primary btn-lg">Pedir Presupuesto</a>
+                        <a href="#servicios" class="btn btn-secondary btn-lg">Nuestros Servicios</a>
+                    </div>
+                </div>
+                <div class="hero-image reveal-right">
+                    <div class="image-wrapper">
+                        <!-- Placeholder using gradient instead of image -->
+                        <div class="hero-image-placeholder">
+                            <i class="ph-duotone ph-lightbulb"></i>
+                        </div>
+                        <div class="image-glow"></div>
+                        <div class="floating-badge">
+                            <i class="ph-fill ph-check-circle"></i>
+                            <div>
+                                <strong>100%</strong>
+                                <span>Garantizado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section bg-light" id="servicios">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Nuestros Servicios</h2>
+                    <p>Soluciones eléctricas integrales adaptadas a todas tus necesidades, tanto a nivel residencial como industrial.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <div class="card-icon">
+                            <i class="ph-duotone ph-house-line"></i>
+                        </div>
+                        <h3>Electricidad Residencial</h3>
+                        <p>Instalaciones completas para viviendas, reformas, iluminación LED y domótica.</p>
+                    </article>
+                    
+                    <article class="service-card reveal reveal-delay-1">
+                        <div class="card-icon">
+                            <i class="ph-duotone ph-buildings"></i>
+                        </div>
+                        <h3>Instalaciones Comerciales</h3>
+                        <p>Mantenimiento a empresas, certificados de eficiencia energética e iluminación técnica.</p>
+                    </article>
+                    
+                    <article class="service-card reveal reveal-delay-2">
+                        <div class="card-icon">
+                            <i class="ph-duotone ph-siren"></i>
+                        </div>
+                        <h3>Urgencias 24/7</h3>
+                        <p>Atención rápida para apagones, cortocircuitos y averías críticas en escasas horas.</p>
+                    </article>
+                    
+                    <article class="service-card reveal">
+                        <div class="card-icon">
+                            <i class="ph-duotone ph-plugs-connected"></i>
+                        </div>
+                        <h3>Cuadros Eléctricos</h3>
+                        <p>Sustitución y actualización de cuadros eléctricos respetando la normativa vigente.</p>
+                    </article>
+
+                    <article class="service-card reveal reveal-delay-1">
+                        <div class="card-icon">
+                            <i class="ph-duotone ph-car-profile"></i>
+                        </div>
+                        <h3>Puntos de Recarga</h3>
+                        <p>Instalación de cargadores para vehículos eléctricos en garajes privados y comunitarios.</p>
+                    </article>
+
+                    <article class="service-card reveal reveal-delay-2">
+                        <div class="card-icon">
+                            <i class="ph-duotone ph-file-text"></i>
+                        </div>
+                        <h3>Boletines Eléctricos</h3>
+                        <p>Expedición de Certificados de Instalación Eléctrica rápidos y económicos.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features/Why Us -->
+        <section class="features section" id="nosotros">
+            <div class="container">
+                <div class="features-wrapper">
+                    <div class="features-content reveal">
+                        <h2>¿Por qué elegir Jucalux?</h2>
+                        <p>Llevamos años ofreciendo soluciones eléctricas con un compromiso inquebrantable por la calidad y la seguridad. Tu satisfacción es nuestra prioridad.</p>
+                        
+                        <ul class="features-list">
+                            <li>
+                                <i class="ph-fill ph-check-circle"></i>
+                                <div>
+                                    <strong>Profesionales Certificados</strong>
+                                    <span>Técnicos autorizados y en constante formación.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="ph-fill ph-clock"></i>
+                                <div>
+                                    <strong>Respuesta Inmediata</strong>
+                                    <span>Llegamos a tu domicilio en el menor tiempo posible.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="ph-fill ph-shield-check"></i>
+                                <div>
+                                    <strong>Garantía de Servicio</strong>
+                                    <span>Todos nuestros trabajos están garantizados por escrito.</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="features-stats reveal-right">
+                        <div class="stat-box">
+                            <h3>15+</h3>
+                            <p>Años de Experiencia</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>2.5k</h3>
+                            <p>Clientes Satisfechos</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>24/7</h3>
+                            <p>Disponibilidad</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>100%</h3>
+                            <p>Seguridad</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section bg-light" id="contacto">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <h2>Contacta con nosotros</h2>
+                        <p>¿Tienes una avería o necesitas un presupuesto? Rellena el formulario o llámanos. Estaremos encantados de ayudarte.</p>
+                        
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="ph-fill ph-phone"></i>
+                                </div>
+                                <div>
+                                    <strong>Teléfono</strong>
+                                    <span>+34 900 000 000</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="ph-fill ph-envelope-simple"></i>
+                                </div>
+                                <div>
+                                    <strong>Email</strong>
+                                    <span>contacto@jucalux.com</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="ph-fill ph-map-pin"></i>
+                                </div>
+                                <div>
+                                    <strong>Ubicación</strong>
+                                    <span>Madrid, España (Servicio en toda la Comunidad)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-wrapper reveal-right">
+                        <form class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Nombre completo</label>
+                                <input type="text" id="name" placeholder="Ej. Juan Pérez" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Correo electrónico</label>
+                                <input type="email" id="email" placeholder="juan@ejemplo.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Servicio de interés</label>
+                                <select id="service">
+                                    <option value="" disabled selected>Selecciona un servicio</option>
+                                    <option value="urgencia">Urgencia 24H</option>
+                                    <option value="instalacion">Nueva Instalación</option>
+                                    <option value="mantenimiento">Mantenimiento</option>
+                                    <option value="boletin">Boletín Eléctrico</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Mensaje</label>
+                                <textarea id="message" rows="4" placeholder="Cuéntanos más sobre lo que necesitas..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <i class="ph-fill ph-lightning"></i>
+                        Juca<span>lux</span>
+                    </a>
+                    <p>Tu electricista de confianza para todo tipo de instalaciones, mantenimientos y reparación de averías.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="ph-fill ph-instagram-logo"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="#">Electricidad Residencial</a></li>
+                        <li><a href="#">Cuadros Eléctricos</a></li>
+                        <li><a href="#">Iluminación LED</a></li>
+                        <li><a href="#">Certificados (Boletines)</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Jucalux. Todos los derechos reservados.</p>
+                <div class="legal-links">
+                    <a href="#">Aviso Legal</a>
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
